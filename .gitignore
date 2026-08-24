@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+:memory:.ses
+
+# Vector store data (regenerate via ingestion)
+chroma_db/*
+!chroma_db/.gitkeep
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
